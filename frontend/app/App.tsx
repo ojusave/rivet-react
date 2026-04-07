@@ -45,7 +45,7 @@ export function App() {
 						<RenderLogo variant="mark" height={28} />
 						<div className="flex flex-col">
 							<span className="text-xs font-medium uppercase tracking-wide text-muted-foreground">RivetKit</span>
-							<span className="text-sm font-semibold leading-tight text-foreground">React Counter</span>
+							<span className="text-sm font-semibold leading-tight text-foreground">React Integration</span>
 						</div>
 					</div>
 				}
@@ -64,10 +64,10 @@ export function App() {
 
 			<main className="relative z-10 flex min-h-0 flex-1 flex-col items-center justify-center px-4 py-12 sm:px-6">
 				<h1 className="max-w-3xl text-center font-sans text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-					Shared counter
+					React Integration
 				</h1>
 				<p className="mx-auto mt-4 max-w-xl text-center text-base text-muted-foreground sm:text-lg">
-					Same actor key in multiple tabs = shared state in real time.
+					Type-safe React hooks for Rivet Actors — connect your UI to real-time backend state with <code className="rounded bg-muted px-1.5 py-0.5 text-sm">useActor</code>.
 				</p>
 
 				<div className="mt-10 w-full max-w-md">
